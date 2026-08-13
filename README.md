@@ -22,7 +22,7 @@ A comprehensive REST API for managing professional soccer teams, players, and st
   - JWT token authentication
 - Technical Features
   - RESTful API architecture
-  - Pagination support
+  - Structured API responses
   - Input validation
   - Comprehensive error handling
   - PostgreSQL database
@@ -128,7 +128,7 @@ A comprehensive REST API for managing professional soccer teams, players, and st
 
 #### 2. Get All Teams
 - **Endpoint:** `GET /v1/team`
-- **Description:** List all teams with pagination
+- **Description:** Retrieve all registered soccer teams
 - **Query Parameters:** 
   - `page` (optional): Page number
   - `limit` (optional): Items per page
@@ -414,11 +414,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Sohel Datta**
+**Harshit Tripathi**
 
-* GitHub: [@soheldatta17](https://github.com/soheldatta17)
-* Email: soheldatta17@gmail.com
+* GitHub: [@Harshit-Tripathi-28](https://github.com/Harshit-Tripathi-28)
+* Email: ht4065768@gmail.com
 
 ## ©️ Copyright
 
-Copyright © 2024 [Sohel Datta](https://github.com/soheldatta17). All rights reserved.
+Copyright © 2024 [Harshit Tripathi](https://github.com/Harshit-Tripathi-28). All rights reserved.

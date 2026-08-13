@@ -2,10 +2,10 @@
  * Swagger Configuration
  * Part of Soccer Team Management API
  * 
- * @author Sohel Datta <soheldatta17@gmail.com>
- * @copyright Copyright (c) 2024 Sohel Datta
+ * @author Harshit Tripathi <ht4065768@gmail.com>
+ * @copyright Copyright (c) 2026 Harshit Tripathi
  * @license MIT
- * @repository https://github.com/soheldatta17/soccer-prisma-backend
+ * @repository https://github.com/Harshit-Tripathi-28/Soccer-Team-Management
  */
 
 import swaggerJsdoc from 'swagger-jsdoc';
@@ -22,11 +22,11 @@ const options = {
         url: 'https://opensource.org/licenses/MIT',
       },
       contact: {
-        name: 'Sohel Datta',
-        email: 'soheldatta17@gmail.com',
-        url: 'https://github.com/soheldatta17',
+        name: 'Harshit Tripathi',
+        email: 'ht4065768@gmail.com',
+        url: 'https://github.com/Harshit-Tripathi-28',
       },
-      termsOfService: 'https://github.com/soheldatta17/soccer-prisma-backend/blob/main/LICENSE',
+      termsOfService: 'https://github.com/Harshit-Tripathi-28/Soccer-Team-Management/blob/main/LICENSE',
     },
     servers: [
       {
@@ -34,7 +34,7 @@ const options = {
         description: 'Development server',
       },
       {
-        url: 'https://soccer-prisma-backend-frw3ocun1-soheldatta17s-projects.vercel.app',
+        url: 'https://Soccer-Team-Management-frw3ocun1-Harshit-Tripathi-28s-projects.vercel.app',
         description: 'Production server',
       },
     ],

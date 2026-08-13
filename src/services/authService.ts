@@ -4,10 +4,10 @@
  * 
  * Provides core authentication and user management functionality.
  * 
- * @author Sohel Datta <soheldatta17@gmail.com>
- * @copyright Copyright (c) 2024 Sohel Datta
+ * @author Harshit Tripathi <ht4065768@gmail.com>
+ * @copyright Copyright (c) 2026 Harshit Tripathi
  * @license MIT
- * @repository https://github.com/soheldatta17/soccer-prisma-backend
+ * @repository https://github.com/Harshit-Tripathi-28/Soccer-Team-Management
  */
 
 import { Request } from 'express';

@@ -1,15 +1,15 @@
 {
-  "name": "community-roles",
+  "name": "soccer-team-management-api",
   "version": "1.0.0",
   "type": "module",
   "author": {
-    "name": "Sohel Datta",
-    "email": "soheldatta17@gmail.com",
-    "url": "https://github.com/soheldatta17"
+    "name": "Harshit Tripathi",
+    "email": "ht4065768@gmail.com",
+    "url": "https://github.com/Harshit-Tripathi-28"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/soheldatta17/soccer-prisma-backend.git"
+    "url": "https://github.com/Harshit-Tripathi-28/Soccer-Team-Management.git"
   },
   "license": "MIT",
   "scripts": {
